@@ -1,0 +1,9 @@
+.tools/
+.screenshots/
+library-frontend/node_modules/
+library-frontend/dist/
+library-backend/target/
+*.log
+.idea/
+.vscode/
+*.iml
